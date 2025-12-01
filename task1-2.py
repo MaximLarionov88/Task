@@ -1,0 +1,6 @@
+a = int(input())
+b = int(input())
+print("Сумма:",a+b,)
+print("Разность:",abs(a-b),)
+print("Произведение:",a*b)
+print("Частное:",a/b)

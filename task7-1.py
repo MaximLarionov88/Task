@@ -1,0 +1,15 @@
+filename = "номер группы.txt"
+file = open(filename, "w", encoding="utf-8")
+n = int(input("Сколько студентов хотите ввести? "))
+for i in range(n):
+    print("\nСтудент"+str(i+1)+":")
+    name = input("Фамилия: ")
+    email = input("Email: ")
+    file.write(name + "-" + email + "\n") 
+file.close()
+print("\nДанные записаны в файл!")
+print("\nСодержимое файла:")
+file = open(filename, "r", encoding="utf-8")
+content = file.read()
+print(content)
+file.close()
